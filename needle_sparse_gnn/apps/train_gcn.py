@@ -10,6 +10,9 @@ Structure follows the other apps' training files:
     train_gcn          n_epochs of training with model selection on val loss
     evaluate_gcn       accuracy / loss on every split from one eval-mode pass
 """
+
+# This file contains "substantial AI-generated code"
+
 import argparse
 import sys
 import time

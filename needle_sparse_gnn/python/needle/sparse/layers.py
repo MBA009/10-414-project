@@ -9,10 +9,6 @@ CLASSES
         adjacency. A fixed-weight neighborhood average. ReLU is applied outside.
     DenseGCNLayer(in_dim, out_dim): H' = A_norm @ (H W) + b
         Same as GCNLayer, but uses dense matmuls instead of sparse ones 
-STRETCH GOAL CLASSES (not implemented)
-    GATLayer(in_dim, out_dim): learned attention weights per edge
-        scores via SDDMM on existing edges -> LeakyReLU -> EdgeSoftmax -> SpMM.
-        (Stretch goal.)
 """
 
 # This file contains "substantial AI-generated code"
